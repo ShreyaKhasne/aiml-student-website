@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sanjivani University logo placeholder">
+  <circle cx="60" cy="60" r="57" fill="#142B4A"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#D9A441" stroke-width="3"/>
+  <path d="M60 27l31 15v12c0 21-13 34-31 41-18-7-31-20-31-41V42z" fill="#fff"/>
+  <path d="M60 36l23 11v8c0 15-9 25-23 31-14-6-23-16-23-31v-8z" fill="#244B75"/>
+  <path d="M60 46v31M43 55h34" stroke="#D9A441" stroke-width="4"/>
+  <circle cx="60" cy="60" r="7" fill="#fff"/>
+</svg>
